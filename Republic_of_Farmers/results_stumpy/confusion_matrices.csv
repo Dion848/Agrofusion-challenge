@@ -1,0 +1,307 @@
+seed,setting,group,model,true,predicted,count
+42,1 same countries,FR+DE+PL held-out,stumpy,B11,B11,595
+42,1 same countries,FR+DE+PL held-out,stumpy,B11,B13,479
+42,1 same countries,FR+DE+PL held-out,stumpy,B11,B16,326
+42,1 same countries,FR+DE+PL held-out,stumpy,B11,B32,497
+42,1 same countries,FR+DE+PL held-out,stumpy,B13,B11,156
+42,1 same countries,FR+DE+PL held-out,stumpy,B13,B13,237
+42,1 same countries,FR+DE+PL held-out,stumpy,B13,B16,132
+42,1 same countries,FR+DE+PL held-out,stumpy,B13,B32,177
+42,1 same countries,FR+DE+PL held-out,stumpy,B16,B11,229
+42,1 same countries,FR+DE+PL held-out,stumpy,B16,B13,253
+42,1 same countries,FR+DE+PL held-out,stumpy,B16,B16,662
+42,1 same countries,FR+DE+PL held-out,stumpy,B16,B32,201
+42,1 same countries,FR+DE+PL held-out,stumpy,B32,B11,174
+42,1 same countries,FR+DE+PL held-out,stumpy,B32,B13,149
+42,1 same countries,FR+DE+PL held-out,stumpy,B32,B16,107
+42,1 same countries,FR+DE+PL held-out,stumpy,B32,B32,286
+42,2 new countries,BG,stumpy,B11,B11,680
+42,2 new countries,BG,stumpy,B11,B16,41
+42,2 new countries,BG,stumpy,B16,B11,213
+42,2 new countries,BG,stumpy,B16,B16,30
+42,2 new countries,CZ,stumpy,B11,B11,328
+42,2 new countries,CZ,stumpy,B11,B13,219
+42,2 new countries,CZ,stumpy,B11,B16,224
+42,2 new countries,CZ,stumpy,B11,B32,532
+42,2 new countries,CZ,stumpy,B13,B11,107
+42,2 new countries,CZ,stumpy,B13,B13,99
+42,2 new countries,CZ,stumpy,B13,B16,85
+42,2 new countries,CZ,stumpy,B13,B32,181
+42,2 new countries,CZ,stumpy,B16,B11,56
+42,2 new countries,CZ,stumpy,B16,B13,57
+42,2 new countries,CZ,stumpy,B16,B16,200
+42,2 new countries,CZ,stumpy,B16,B32,110
+42,2 new countries,CZ,stumpy,B32,B11,123
+42,2 new countries,CZ,stumpy,B32,B13,69
+42,2 new countries,CZ,stumpy,B32,B16,130
+42,2 new countries,CZ,stumpy,B32,B32,345
+42,2 new countries,DK,stumpy,B11,B11,48
+42,2 new countries,DK,stumpy,B11,B13,23
+42,2 new countries,DK,stumpy,B11,B16,198
+42,2 new countries,DK,stumpy,B11,B32,399
+42,2 new countries,DK,stumpy,B13,B11,35
+42,2 new countries,DK,stumpy,B13,B13,43
+42,2 new countries,DK,stumpy,B13,B16,428
+42,2 new countries,DK,stumpy,B13,B32,566
+42,2 new countries,DK,stumpy,B16,B11,6
+42,2 new countries,DK,stumpy,B16,B13,0
+42,2 new countries,DK,stumpy,B16,B16,160
+42,2 new countries,DK,stumpy,B16,B32,99
+42,2 new countries,DK,stumpy,B32,B11,13
+42,2 new countries,DK,stumpy,B32,B13,6
+42,2 new countries,DK,stumpy,B32,B16,79
+42,2 new countries,DK,stumpy,B32,B32,165
+42,2 new countries,ES,stumpy,B11,B11,753
+42,2 new countries,ES,stumpy,B11,B13,649
+42,2 new countries,ES,stumpy,B11,B16,533
+42,2 new countries,ES,stumpy,B13,B11,980
+42,2 new countries,ES,stumpy,B13,B13,1202
+42,2 new countries,ES,stumpy,B13,B16,922
+42,2 new countries,ES,stumpy,B16,B11,179
+42,2 new countries,ES,stumpy,B16,B13,89
+42,2 new countries,ES,stumpy,B16,B16,374
+42,2 new countries,RO,stumpy,B11,B11,738
+42,2 new countries,RO,stumpy,B11,B16,75
+42,2 new countries,RO,stumpy,B11,B32,259
+42,2 new countries,RO,stumpy,B16,B11,1147
+42,2 new countries,RO,stumpy,B16,B16,343
+42,2 new countries,RO,stumpy,B16,B32,174
+42,2 new countries,RO,stumpy,B32,B11,259
+42,2 new countries,RO,stumpy,B32,B16,20
+42,2 new countries,RO,stumpy,B32,B32,93
+42,2 new countries,OTHER (pooled),stumpy,B11,B11,1751
+42,2 new countries,OTHER (pooled),stumpy,B11,B13,1523
+42,2 new countries,OTHER (pooled),stumpy,B11,B16,1887
+42,2 new countries,OTHER (pooled),stumpy,B11,B32,1538
+42,2 new countries,OTHER (pooled),stumpy,B13,B11,763
+42,2 new countries,OTHER (pooled),stumpy,B13,B13,797
+42,2 new countries,OTHER (pooled),stumpy,B13,B16,1461
+42,2 new countries,OTHER (pooled),stumpy,B13,B32,597
+42,2 new countries,OTHER (pooled),stumpy,B16,B11,1218
+42,2 new countries,OTHER (pooled),stumpy,B16,B13,643
+42,2 new countries,OTHER (pooled),stumpy,B16,B16,2199
+42,2 new countries,OTHER (pooled),stumpy,B16,B32,510
+42,2 new countries,OTHER (pooled),stumpy,B32,B11,364
+42,2 new countries,OTHER (pooled),stumpy,B32,B13,337
+42,2 new countries,OTHER (pooled),stumpy,B32,B16,404
+42,2 new countries,OTHER (pooled),stumpy,B32,B32,433
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B11,B11,362
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B11,B13,1251
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B11,B16,1910
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B11,B32,813
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B13,B11,168
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B13,B13,490
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B13,B16,638
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B13,B32,253
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B16,B11,206
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B16,B13,557
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B16,B16,2292
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B16,B32,307
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B32,B11,105
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B32,B13,416
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B32,B16,716
+42,3 2018 to 2022,FR+DE+PL 2022,stumpy,B32,B32,451
+42,1 same countries,FR+DE+PL held-out,random_forest,B11,B11,1386
+42,1 same countries,FR+DE+PL held-out,random_forest,B11,B13,241
+42,1 same countries,FR+DE+PL held-out,random_forest,B11,B16,79
+42,1 same countries,FR+DE+PL held-out,random_forest,B11,B32,191
+42,1 same countries,FR+DE+PL held-out,random_forest,B13,B11,223
+42,1 same countries,FR+DE+PL held-out,random_forest,B13,B13,378
+42,1 same countries,FR+DE+PL held-out,random_forest,B13,B16,40
+42,1 same countries,FR+DE+PL held-out,random_forest,B13,B32,61
+42,1 same countries,FR+DE+PL held-out,random_forest,B16,B11,24
+42,1 same countries,FR+DE+PL held-out,random_forest,B16,B13,26
+42,1 same countries,FR+DE+PL held-out,random_forest,B16,B16,1269
+42,1 same countries,FR+DE+PL held-out,random_forest,B16,B32,26
+42,1 same countries,FR+DE+PL held-out,random_forest,B32,B11,221
+42,1 same countries,FR+DE+PL held-out,random_forest,B32,B13,49
+42,1 same countries,FR+DE+PL held-out,random_forest,B32,B16,21
+42,1 same countries,FR+DE+PL held-out,random_forest,B32,B32,425
+42,2 new countries,BG,random_forest,B11,B11,645
+42,2 new countries,BG,random_forest,B11,B16,105
+42,2 new countries,BG,random_forest,B16,B11,2
+42,2 new countries,BG,random_forest,B16,B16,417
+42,2 new countries,CZ,random_forest,B11,B11,881
+42,2 new countries,CZ,random_forest,B11,B13,285
+42,2 new countries,CZ,random_forest,B11,B16,15
+42,2 new countries,CZ,random_forest,B11,B32,122
+42,2 new countries,CZ,random_forest,B13,B11,138
+42,2 new countries,CZ,random_forest,B13,B13,292
+42,2 new countries,CZ,random_forest,B13,B16,13
+42,2 new countries,CZ,random_forest,B13,B32,29
+42,2 new countries,CZ,random_forest,B16,B11,3
+42,2 new countries,CZ,random_forest,B16,B13,7
+42,2 new countries,CZ,random_forest,B16,B16,409
+42,2 new countries,CZ,random_forest,B16,B32,4
+42,2 new countries,CZ,random_forest,B32,B11,171
+42,2 new countries,CZ,random_forest,B32,B13,64
+42,2 new countries,CZ,random_forest,B32,B16,8
+42,2 new countries,CZ,random_forest,B32,B32,424
+42,2 new countries,DK,random_forest,B11,B11,446
+42,2 new countries,DK,random_forest,B11,B13,116
+42,2 new countries,DK,random_forest,B11,B16,13
+42,2 new countries,DK,random_forest,B11,B32,93
+42,2 new countries,DK,random_forest,B13,B11,291
+42,2 new countries,DK,random_forest,B13,B13,591
+42,2 new countries,DK,random_forest,B13,B16,118
+42,2 new countries,DK,random_forest,B13,B32,72
+42,2 new countries,DK,random_forest,B16,B11,0
+42,2 new countries,DK,random_forest,B16,B13,6
+42,2 new countries,DK,random_forest,B16,B16,259
+42,2 new countries,DK,random_forest,B16,B32,0
+42,2 new countries,DK,random_forest,B32,B11,70
+42,2 new countries,DK,random_forest,B32,B13,41
+42,2 new countries,DK,random_forest,B32,B16,14
+42,2 new countries,DK,random_forest,B32,B32,138
+42,2 new countries,ES,random_forest,B11,B11,1196
+42,2 new countries,ES,random_forest,B11,B13,681
+42,2 new countries,ES,random_forest,B11,B16,62
+42,2 new countries,ES,random_forest,B13,B11,1418
+42,2 new countries,ES,random_forest,B13,B13,1598
+42,2 new countries,ES,random_forest,B13,B16,101
+42,2 new countries,ES,random_forest,B16,B11,4
+42,2 new countries,ES,random_forest,B16,B13,30
+42,2 new countries,ES,random_forest,B16,B16,619
+42,2 new countries,RO,random_forest,B11,B11,660
+42,2 new countries,RO,random_forest,B11,B16,166
+42,2 new countries,RO,random_forest,B11,B32,213
+42,2 new countries,RO,random_forest,B16,B11,83
+42,2 new countries,RO,random_forest,B16,B16,1762
+42,2 new countries,RO,random_forest,B16,B32,27
+42,2 new countries,RO,random_forest,B32,B11,223
+42,2 new countries,RO,random_forest,B32,B16,41
+42,2 new countries,RO,random_forest,B32,B32,139
+42,2 new countries,OTHER (pooled),random_forest,B11,B11,3855
+42,2 new countries,OTHER (pooled),random_forest,B11,B13,1636
+42,2 new countries,OTHER (pooled),random_forest,B11,B16,769
+42,2 new countries,OTHER (pooled),random_forest,B11,B32,439
+42,2 new countries,OTHER (pooled),random_forest,B13,B11,952
+42,2 new countries,OTHER (pooled),random_forest,B13,B13,1603
+42,2 new countries,OTHER (pooled),random_forest,B13,B16,921
+42,2 new countries,OTHER (pooled),random_forest,B13,B32,142
+42,2 new countries,OTHER (pooled),random_forest,B16,B11,68
+42,2 new countries,OTHER (pooled),random_forest,B16,B13,82
+42,2 new countries,OTHER (pooled),random_forest,B16,B16,4393
+42,2 new countries,OTHER (pooled),random_forest,B16,B32,27
+42,2 new countries,OTHER (pooled),random_forest,B32,B11,624
+42,2 new countries,OTHER (pooled),random_forest,B32,B13,298
+42,2 new countries,OTHER (pooled),random_forest,B32,B16,217
+42,2 new countries,OTHER (pooled),random_forest,B32,B32,399
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B11,B11,3291
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B11,B13,530
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B11,B16,330
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B11,B32,185
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B13,B11,853
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B13,B13,528
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B13,B16,113
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B13,B32,55
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B16,B11,76
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B16,B13,101
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B16,B16,3163
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B16,B32,22
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B32,B11,905
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B32,B13,228
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B32,B16,84
+42,3 2018 to 2022,FR+DE+PL 2022,random_forest,B32,B32,471
+42,1 same countries,FR+DE+PL held-out,lightgbm,B11,B11,1185
+42,1 same countries,FR+DE+PL held-out,lightgbm,B11,B13,353
+42,1 same countries,FR+DE+PL held-out,lightgbm,B11,B16,75
+42,1 same countries,FR+DE+PL held-out,lightgbm,B11,B32,284
+42,1 same countries,FR+DE+PL held-out,lightgbm,B13,B11,163
+42,1 same countries,FR+DE+PL held-out,lightgbm,B13,B13,422
+42,1 same countries,FR+DE+PL held-out,lightgbm,B13,B16,32
+42,1 same countries,FR+DE+PL held-out,lightgbm,B13,B32,85
+42,1 same countries,FR+DE+PL held-out,lightgbm,B16,B11,19
+42,1 same countries,FR+DE+PL held-out,lightgbm,B16,B13,37
+42,1 same countries,FR+DE+PL held-out,lightgbm,B16,B16,1264
+42,1 same countries,FR+DE+PL held-out,lightgbm,B16,B32,25
+42,1 same countries,FR+DE+PL held-out,lightgbm,B32,B11,149
+42,1 same countries,FR+DE+PL held-out,lightgbm,B32,B13,83
+42,1 same countries,FR+DE+PL held-out,lightgbm,B32,B16,18
+42,1 same countries,FR+DE+PL held-out,lightgbm,B32,B32,466
+42,2 new countries,BG,lightgbm,B11,B11,409
+42,2 new countries,BG,lightgbm,B11,B16,94
+42,2 new countries,BG,lightgbm,B16,B11,2
+42,2 new countries,BG,lightgbm,B16,B16,412
+42,2 new countries,CZ,lightgbm,B11,B11,744
+42,2 new countries,CZ,lightgbm,B11,B13,361
+42,2 new countries,CZ,lightgbm,B11,B16,14
+42,2 new countries,CZ,lightgbm,B11,B32,184
+42,2 new countries,CZ,lightgbm,B13,B11,108
+42,2 new countries,CZ,lightgbm,B13,B13,324
+42,2 new countries,CZ,lightgbm,B13,B16,10
+42,2 new countries,CZ,lightgbm,B13,B32,30
+42,2 new countries,CZ,lightgbm,B16,B11,2
+42,2 new countries,CZ,lightgbm,B16,B13,10
+42,2 new countries,CZ,lightgbm,B16,B16,407
+42,2 new countries,CZ,lightgbm,B16,B32,4
+42,2 new countries,CZ,lightgbm,B32,B11,125
+42,2 new countries,CZ,lightgbm,B32,B13,83
+42,2 new countries,CZ,lightgbm,B32,B16,11
+42,2 new countries,CZ,lightgbm,B32,B32,448
+42,2 new countries,DK,lightgbm,B11,B11,301
+42,2 new countries,DK,lightgbm,B11,B13,275
+42,2 new countries,DK,lightgbm,B11,B16,5
+42,2 new countries,DK,lightgbm,B11,B32,87
+42,2 new countries,DK,lightgbm,B13,B11,80
+42,2 new countries,DK,lightgbm,B13,B13,864
+42,2 new countries,DK,lightgbm,B13,B16,58
+42,2 new countries,DK,lightgbm,B13,B32,70
+42,2 new countries,DK,lightgbm,B16,B11,0
+42,2 new countries,DK,lightgbm,B16,B13,10
+42,2 new countries,DK,lightgbm,B16,B16,253
+42,2 new countries,DK,lightgbm,B16,B32,2
+42,2 new countries,DK,lightgbm,B32,B11,27
+42,2 new countries,DK,lightgbm,B32,B13,97
+42,2 new countries,DK,lightgbm,B32,B16,7
+42,2 new countries,DK,lightgbm,B32,B32,132
+42,2 new countries,ES,lightgbm,B11,B11,816
+42,2 new countries,ES,lightgbm,B11,B13,1052
+42,2 new countries,ES,lightgbm,B11,B16,41
+42,2 new countries,ES,lightgbm,B13,B11,732
+42,2 new countries,ES,lightgbm,B13,B13,2262
+42,2 new countries,ES,lightgbm,B13,B16,85
+42,2 new countries,ES,lightgbm,B16,B11,1
+42,2 new countries,ES,lightgbm,B16,B13,27
+42,2 new countries,ES,lightgbm,B16,B16,625
+42,2 new countries,RO,lightgbm,B11,B11,411
+42,2 new countries,RO,lightgbm,B11,B16,158
+42,2 new countries,RO,lightgbm,B11,B32,276
+42,2 new countries,RO,lightgbm,B16,B11,29
+42,2 new countries,RO,lightgbm,B16,B16,1702
+42,2 new countries,RO,lightgbm,B16,B32,28
+42,2 new countries,RO,lightgbm,B32,B11,150
+42,2 new countries,RO,lightgbm,B32,B16,30
+42,2 new countries,RO,lightgbm,B32,B32,176
+42,2 new countries,OTHER (pooled),lightgbm,B11,B11,2750
+42,2 new countries,OTHER (pooled),lightgbm,B11,B13,2614
+42,2 new countries,OTHER (pooled),lightgbm,B11,B16,636
+42,2 new countries,OTHER (pooled),lightgbm,B11,B32,699
+42,2 new countries,OTHER (pooled),lightgbm,B13,B11,620
+42,2 new countries,OTHER (pooled),lightgbm,B13,B13,2120
+42,2 new countries,OTHER (pooled),lightgbm,B13,B16,706
+42,2 new countries,OTHER (pooled),lightgbm,B13,B32,172
+42,2 new countries,OTHER (pooled),lightgbm,B16,B11,44
+42,2 new countries,OTHER (pooled),lightgbm,B16,B13,158
+42,2 new countries,OTHER (pooled),lightgbm,B16,B16,4329
+42,2 new countries,OTHER (pooled),lightgbm,B16,B32,39
+42,2 new countries,OTHER (pooled),lightgbm,B32,B11,346
+42,2 new countries,OTHER (pooled),lightgbm,B32,B13,523
+42,2 new countries,OTHER (pooled),lightgbm,B32,B16,181
+42,2 new countries,OTHER (pooled),lightgbm,B32,B32,488
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B11,B11,2749
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B11,B13,845
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B11,B16,280
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B11,B32,462
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B13,B11,675
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B13,B13,679
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B13,B16,84
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B13,B32,111
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B16,B11,61
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B16,B13,147
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B16,B16,3108
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B16,B32,46
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B32,B11,673
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B32,B13,305
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B32,B16,59
+42,3 2018 to 2022,FR+DE+PL 2022,lightgbm,B32,B32,651

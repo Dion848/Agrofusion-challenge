@@ -1,0 +1,9 @@
+seed,window,normalize,val_macro_f1,seconds
+42,3,True,0.2953,2.7
+42,4,True,0.3118,2.7
+42,5,True,0.3608,2.6
+42,6,True,0.3914,2.5
+42,3,False,0.3492,12.5
+42,4,False,0.3813,12.5
+42,5,False,0.3778,12.3
+42,6,False,0.3861,12.6
