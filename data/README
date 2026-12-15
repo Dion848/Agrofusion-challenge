@@ -1,3 +1,4 @@
 All data used comes from the paper "A Pan-European Multimodal Dataset Linking Field Photos with Satellite Image Time Series for Agricultural Mapping"
 
-In this folder we have uploaded the raw files we used for each document
+In this folder we uploaded data that is possible to upload and the data that exceedes the 25mb file limit we have linled to.
+Each notebook describes what data it has used.
