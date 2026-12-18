@@ -1,4 +1,0 @@
-python 3.12.10, numpy 2.5.4, pandas 3.0.6, stumpy Please install this project with setup.py
-seed=42, variables=['NDVI', 'TEMP'], train=['FR', 'DE', 'PL'], test=['BG', 'CZ', 'DK', 'ES', 'RO']+OTHER, crops=['B11', 'B13', 'B16', 'B32']
-windows=[3, 4, 5, 6], normalize=[True, False], reference fields per crop=500, validation fields=2000
-chosen: window=6, normalize=True, scales={'NDVI': 0.33954063289112535, 'TEMP': 0.03234240962381006}
